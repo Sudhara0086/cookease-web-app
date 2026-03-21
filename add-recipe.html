@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Recipe – CookEase</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg ce-navbar fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Cook<span>Ease</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="recipes.html">Recipes</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+          <li class="nav-item ms-lg-2">
+            <a class="nav-link btn-nav active" href="add-recipe.html">+ Add Recipe</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <div class="container">
+      <nav aria-label="breadcrumb" style="margin-bottom:12px;">
+        <ol class="breadcrumb" style="background:none;padding:0;font-size:0.83rem;">
+          <li class="breadcrumb-item"><a href="index.html" style="color:var(--primary);">Home</a></li>
+          <li class="breadcrumb-item active" style="color:var(--text-muted);">Add Recipe</li>
+        </ol>
+      </nav>
+      <h1 class="page-header-title">Share Your <em>Recipe</em></h1>
+      <p>Fill in the form below to share your favourite dish with the CookEase community.</p>
+    </div>
+  </div>
+
+  <!-- FORM PAGE -->
+  <div class="form-page">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+
+          <!-- Success Banner (shown after valid submit) -->
+          <div class="success-banner" id="successBanner">
+            <i class="bi bi-check-circle-fill"></i>
+            <div>
+              <h5>Recipe Submitted Successfully!</h5>
+              <p>Thank you for sharing your recipe with CookEase. It will be reviewed and added to the collection.</p>
+            </div>
+          </div>
+
+          <!-- FORM -->
+          <form id="addRecipeForm" novalidate>
+
+            <!-- Section 1: Basic Info -->
+            <div class="form-card">
+              <h4 class="form-card-title">
+                <span class="step-num">1</span>
+                Basic Information
+              </h4>
+              <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:0;">Start with the basics — what's your recipe called?</p>
+              <hr class="form-divider">
+
+              <div class="mb-4">
+                <label class="ce-label" for="recipeName">Recipe Name <span class="req">*</span></label>
+                <input type="text" id="recipeName" class="ce-input" placeholder="e.g. Mum's Classic Lasagne">
+                <span class="invalid-feedback-ce" id="recipeNameError"></span>
+              </div>
+
+              <div class="mb-4">
+                <label class="ce-label" for="category">Category <span class="req">*</span></label>
+                <select id="category" class="ce-select">
+                  <option value="">Select a category...</option>
+                  <option value="breakfast">🍳 Breakfast</option>
+                  <option value="pasta">🍝 Pasta</option>
+                  <option value="vegetarian">🥗 Vegetarian</option>
+                  <option value="non-vegetarian">🍗 Non-Vegetarian</option>
+                  <option value="dessert">🍮 Dessert</option>
+                  <option value="drinks">🥤 Drinks</option>
+                  <option value="baking">🥖 Baking</option>
+                  <option value="other">🍽️ Other</option>
+                </select>
+                <span class="invalid-feedback-ce" id="categoryError"></span>
+              </div>
+
+              <div class="row g-3 mb-4">
+                <div class="col-md-6">
+                  <label class="ce-label" for="cookTime">Cooking Time <span class="req">*</span></label>
+                  <input type="text" id="cookTime" class="ce-input" placeholder="e.g. 30 minutes">
+                  <span class="invalid-feedback-ce" id="cookTimeError"></span>
+                </div>
+                <div class="col-md-6">
+                  <label class="ce-label" for="servings">Servings <span class="req">*</span></label>
+                  <input type="text" id="servings" class="ce-input" placeholder="e.g. 4 people">
+                  <span class="invalid-feedback-ce" id="servingsError"></span>
+                </div>
+              </div>
+
+              <div class="mb-2">
+                <label class="ce-label" for="description">Short Description <span class="req">*</span></label>
+                <textarea id="description" class="ce-textarea" rows="3" placeholder="Write a short, appetising description of your dish..." maxlength="300"></textarea>
+                <span class="char-counter" id="descCounter">0 / 250</span>
+                <span class="invalid-feedback-ce" id="descriptionError"></span>
+              </div>
+            </div>
+
+            <!-- Section 2: Ingredients -->
+            <div class="form-card">
+              <h4 class="form-card-title">
+                <span class="step-num">2</span>
+                Ingredients
+              </h4>
+              <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:0;">List each ingredient on a new line for clarity.</p>
+              <hr class="form-divider">
+
+              <div class="mb-2">
+                <label class="ce-label" for="ingredients">Ingredients List <span class="req">*</span></label>
+                <textarea id="ingredients" class="ce-textarea" rows="8"
+                  placeholder="e.g.&#10;2 cups all-purpose flour&#10;1 tsp baking powder&#10;3 large eggs&#10;1 cup milk..."></textarea>
+                <span class="field-hint"><i class="bi bi-info-circle"></i> Write one ingredient per line, including quantities.</span>
+                <span class="invalid-feedback-ce" id="ingredientsError"></span>
+              </div>
+            </div>
+
+            <!-- Section 3: Steps -->
+            <div class="form-card">
+              <h4 class="form-card-title">
+                <span class="step-num">3</span>
+                Cooking Steps
+              </h4>
+              <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:0;">Walk us through how to prepare the dish, step by step.</p>
+              <hr class="form-divider">
+
+              <div class="mb-2">
+                <label class="ce-label" for="steps">Step-by-Step Instructions <span class="req">*</span></label>
+                <textarea id="steps" class="ce-textarea" rows="10"
+                  placeholder="e.g.&#10;Step 1: Preheat oven to 180°C...&#10;Step 2: Mix flour and butter...&#10;Step 3: Add eggs one at a time..."></textarea>
+                <span class="field-hint"><i class="bi bi-info-circle"></i> Number each step for clarity. Be specific about temperatures and timings.</span>
+                <span class="invalid-feedback-ce" id="stepsError"></span>
+              </div>
+            </div>
+
+            <!-- Section 4: About You -->
+            <div class="form-card">
+              <h4 class="form-card-title">
+                <span class="step-num">4</span>
+                About You
+              </h4>
+              <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:0;">Let us know who submitted this recipe.</p>
+              <hr class="form-divider">
+
+              <div class="row g-3 mb-4">
+                <div class="col-md-6">
+                  <label class="ce-label" for="authorName">Your Name <span class="req">*</span></label>
+                  <input type="text" id="authorName" class="ce-input" placeholder="e.g. Sithara Weerasinghe">
+                  <span class="invalid-feedback-ce" id="authorNameError"></span>
+                </div>
+                <div class="col-md-6">
+                  <label class="ce-label" for="authorEmail">Email Address <span class="req">*</span></label>
+                  <input type="email" id="authorEmail" class="ce-input" placeholder="e.g. you@example.com">
+                  <span class="invalid-feedback-ce" id="authorEmailError"></span>
+                </div>
+              </div>
+
+              <div class="mb-2">
+                <label class="ce-label" for="authorNote">Personal Note <span style="color:var(--text-muted);font-weight:400;">(optional)</span></label>
+                <textarea id="authorNote" class="ce-textarea" rows="3" placeholder="Share a personal note about this recipe — where you learned it, when you make it, or a special tip..."></textarea>
+              </div>
+            </div>
+
+            <!-- Submit Area -->
+            <div class="submit-area">
+              <div class="terms-check">
+                <input type="checkbox" id="termsCheck">
+                <label for="termsCheck">
+                  I confirm that this is my own original recipe and I give CookEase permission to display it on this platform.
+                </label>
+              </div>
+              <span class="invalid-feedback-ce" id="termsError" style="display:none;margin-bottom:16px;display:none;">Please agree to the terms before submitting.</span>
+
+              <div class="d-flex flex-wrap gap-3 align-items-center">
+                <button type="submit" class="btn-submit-ce" id="submitBtn">
+                  <i class="bi bi-send"></i> Submit Recipe
+                </button>
+                <button type="button" class="btn-reset-ce" id="resetBtn">
+                  <i class="bi bi-arrow-counterclockwise"></i> Reset Form
+                </button>
+              </div>
+            </div>
+
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll to top -->
+  <button id="scrollTopBtn" title="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+  <!-- FOOTER -->
+  <footer class="ce-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="footer-brand">Cook<span>Ease</span></div>
+          <p>Your go-to digital recipe book. Discover, cook, and share delicious meals with ease.</p>
+        </div>
+        <div class="col-lg-2 col-6">
+          <p class="footer-heading">Navigate</p>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="recipes.html">Recipes</a></li>
+            <li><a href="add-recipe.html">Add Recipe</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-6">
+          <p class="footer-heading">Categories</p>
+          <ul class="footer-links">
+            <li><a href="recipes.html">Breakfast</a></li>
+            <li><a href="recipes.html">Vegetarian</a></li>
+            <li><a href="recipes.html">Desserts</a></li>
+            <li><a href="recipes.html">Drinks</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <p class="footer-heading">About CookEase</p>
+          <p>A web application developed as part of the Web Technologies mini project at the Faculty of Technology.</p>
+        </div>
+      </div>
+      <hr class="footer-divider">
+      <p class="footer-copy text-center">© 2024 CookEase · W. P. S. P. Weerasinghe · ICT/2023/018</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/add-recipe.js"></script>
+</body>
+</html>
