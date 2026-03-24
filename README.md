@@ -4,7 +4,7 @@
 | # | Name | Registration Number |
 |---|---|---|
 | 1 | W. P. S. P. Weerasinghe | ICT/2023/018 |
-| 2 | M. M. F. Thahoora Mirzan | ICT/2023/019 |
+| 2 | M. M. F. Thahoora | ICT/2023/019 |
 
 | Field | Details |
 |---|---|

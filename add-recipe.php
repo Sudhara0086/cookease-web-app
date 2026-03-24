@@ -227,7 +227,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 <div class="col-md-6">
                   <label class="ce-label" for="authorName">Your Name <span class="req">*</span></label>
                   <input type="text" id="authorName" name="authorName" class="ce-input"
-                    placeholder="e.g. Sithara Weerasinghe"
+                    placeholder="e.g. Jack Anderson"
                     value="<?= isset($_POST['authorName']) ? htmlspecialchars($_POST['authorName']) : '' ?>">
                   <span class="invalid-feedback-ce" id="authorNameError"></span>
                 </div>
@@ -284,7 +284,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         </div>
       </div>
       <hr class="footer-divider">
-      <p class="footer-copy text-center">© 2024 CookEase · W. P. S. P. Weerasinghe · ICT/2023/018</p>
+      <p class="footer-copy text-center">© 2026 CookEase| Digital Recipe Book| All Rights Reserved.</p>
     </div>
   </footer>
 

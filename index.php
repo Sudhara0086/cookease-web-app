@@ -393,11 +393,11 @@
         </div>
         <div class="col-lg-4">
           <p class="footer-heading">About CookEase</p>
-          <p>A web application developed as part of the Web Technologies mini project at the Faculty of Technology.</p>
+          <p>CookEase is a digital recipe system that helps users discover, organize, and follow recipes easily. It makes cooking simple, convenient and enjoyable for everyone.</p>
         </div>
       </div>
       <hr class="footer-divider">
-      <p class="footer-copy text-center">© 2024 CookEase · W. P. S. P. Weerasinghe · ICT/2023/018</p>
+      <p class="footer-copy text-center">© 2026 CookEase| Digital Recipe Book| All Rights Reserved.</p>
     </div>
   </footer>
 

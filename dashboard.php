@@ -195,7 +195,7 @@ $total_recipes = $count_row['total'];
         </div>
       </div>
       <hr class="footer-divider">
-      <p class="footer-copy text-center">© 2024 CookEase · W. P. S. P. Weerasinghe · ICT/2023/018</p>
+      <p class="footer-copy text-center">© 2026 CookEase| Digital Recipe Book| All Rights Reserved.</p>
     </div>
   </footer>
 
