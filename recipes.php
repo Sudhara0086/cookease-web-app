@@ -1,8 +1,4 @@
 <?php
-// ============================================
-//  CookEase — Recipes Page (PHP + DB)
-//  File: recipes.php
-// ============================================
 session_start();
 require_once 'includes/db.php';
 require_once 'includes/functions.php';
@@ -30,7 +26,7 @@ if ($result) {
 </head>
 <body>
 
-  <!-- ══ NAVBAR ══ -->
+  <!-- NAVBAR -->
   <nav class="navbar navbar-expand-lg ce-navbar fixed-top">
     <div class="container">
       <a class="navbar-brand" href="index.php">👨‍🍳 Cook<span>Ease</span></a>
@@ -55,7 +51,7 @@ if ($result) {
     </div>
   </nav>
 
-  <!-- ══ PAGE HEADER ══ -->
+  <!-- PAGE HEADER -->
   <div class="page-header">
     <div class="container">
       <h1 class="page-header-title">All <em>Recipes</em></h1>
@@ -63,7 +59,7 @@ if ($result) {
     </div>
   </div>
 
-  <!-- ══ SEARCH & FILTERS ══ -->
+  <!-- SEARCH & FILTERS -->
   <div class="search-section">
     <div class="container">
       <div class="search-wrap">
@@ -84,7 +80,7 @@ if ($result) {
     </div>
   </div>
 
-  <!-- ══ RECIPES GRID ══ -->
+  <!-- RECIPES GRID -->
   <section class="section-pad">
     <div class="container">
       <p class="results-info" id="resultsInfo">
@@ -96,7 +92,7 @@ if ($result) {
 
       <div class="row g-4" id="recipesGrid">
 
-        <!-- ── DB Recipes (user submitted) ── -->
+        <!-- DB Recipes (user submitted) -->
         <?php if (count($db_recipes) > 0): ?>
           <?php foreach ($db_recipes as $r): ?>
             <div class="col-xl-3 col-lg-4 col-md-6 reveal recipe-col"
@@ -178,7 +174,7 @@ if ($result) {
     </div>
   </section>
 
-  <!-- ══ RECIPE DETAIL MODAL (for JS cards) ══ -->
+  <!-- RECIPE DETAIL MODAL (for JS cards) -->
   <div class="modal fade ce-modal" id="recipeModal" tabindex="-1">
     <div class="modal-dialog modal-lg modal-dialog-scrollable">
       <div class="modal-content">
@@ -204,7 +200,7 @@ if ($result) {
 
   <button id="scrollTopBtn" title="Back to top"><i class="bi bi-arrow-up"></i></button>
 
-  <!-- ══ FOOTER ══ -->
+  <!-- FOOTER -->
   <footer class="ce-footer">
     <div class="container">
       <div class="row g-4">

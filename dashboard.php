@@ -1,8 +1,4 @@
 <?php
-// ============================================
-//  CookEase — User Dashboard
-//  File: dashboard.php
-// ============================================
 session_start();
 require_once 'includes/db.php';
 require_once 'includes/functions.php';
@@ -54,7 +50,7 @@ $total_recipes = $count_row['total'];
 </head>
 <body>
 
-  <!-- ══ NAVBAR ══ -->
+  <!-- NAVBAR -->
   <nav class="navbar navbar-expand-lg ce-navbar fixed-top">
     <div class="container">
       <a class="navbar-brand" href="index.php">👨‍🍳 Cook<span>Ease</span></a>
@@ -75,7 +71,7 @@ $total_recipes = $count_row['total'];
     </div>
   </nav>
 
-  <!-- ══ PAGE HEADER ══ -->
+  <!-- PAGE HEADER -->
   <div class="page-header">
     <div class="container">
       <h1 class="page-header-title">My <em>Dashboard</em></h1>
@@ -181,7 +177,7 @@ $total_recipes = $count_row['total'];
     </div>
   </section>
 
-  <!-- ══ FOOTER ══ -->
+  <!-- FOOTER -->
   <footer class="ce-footer">
     <div class="container">
       <div class="row g-4">

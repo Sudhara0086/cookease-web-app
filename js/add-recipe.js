@@ -1,12 +1,3 @@
-/*
-   CookEase — add-recipe.js
-   JS Features:
-   - Full custom Form Validation
-   - Real-time character counter
-   - Email regex validation
-   - Success message on submit
-   - Event Handling on all form fields
- */
 
 document.addEventListener('DOMContentLoaded', () => {
 

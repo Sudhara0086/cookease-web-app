@@ -1,8 +1,5 @@
 <?php
-// ============================================
-//  CookEase — Contact Form
-//  File: contact.php
-// ============================================
+
 session_start();
 require_once 'includes/db.php';
 require_once 'includes/functions.php';
@@ -49,7 +46,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 </head>
 <body>
 
-  <!-- ══ NAVBAR ══ -->
+  <!-- NAVBAR -->
   <nav class="navbar navbar-expand-lg ce-navbar fixed-top">
     <div class="container">
       <a class="navbar-brand" href="index.php">👨‍🍳 Cook<span>Ease</span></a>
@@ -73,7 +70,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     </div>
   </nav>
 
-  <!-- ══ PAGE HEADER ══ -->
+  <!-- PAGE HEADER -->
   <div class="page-header">
     <div class="container">
       <h1 class="page-header-title">Get in <em>Touch</em></h1>
@@ -81,7 +78,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     </div>
   </div>
 
-  <!-- ══ CONTACT FORM ══ -->
+  <!-- CONTACT FORM -->
   <section class="section-pad">
     <div class="container">
       <div class="row justify-content-center">
@@ -185,7 +182,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     </div>
   </section>
 
-  <!-- ══ FOOTER ══ -->
+  <!-- FOOTER -->
   <footer class="ce-footer">
     <div class="container">
       <div class="row g-4">

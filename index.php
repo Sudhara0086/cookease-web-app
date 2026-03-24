@@ -17,9 +17,7 @@
 </head>
 <body>
 
-  <!-- ══════════════════════════════════════
-       NAVBAR
-  ══════════════════════════════════════ -->
+  <!-- NAVBAR-->
   <nav class="navbar navbar-expand-lg ce-navbar fixed-top">
     <div class="container">
       <a class="navbar-brand" href="index.php">
@@ -46,9 +44,7 @@
     </div>
   </nav>
 
-  <!-- ══════════════════════════════════════
-       HERO
-  ══════════════════════════════════════ -->
+  <!-- HERO -->
   <section class="ce-hero" id="home">
     <div class="container">
       <div class="row align-items-center g-5">
@@ -144,9 +140,7 @@
     </div>
   </section>
 
-  <!-- ══════════════════════════════════════
-       MARQUEE STRIP
-  ══════════════════════════════════════ -->
+  <!-- MARQUEE STRIP-->
   <div class="marquee-strip">
     <div class="marquee-track">
       <span class="marquee-item"><span class="marquee-dot"></span>Breakfast</span>
@@ -169,9 +163,7 @@
     </div>
   </div>
 
-  <!-- ══════════════════════════════════════
-       FEATURED RECIPES
-  ══════════════════════════════════════ -->
+  <!--FEATURED RECIPES-->
   <section class="section-pad" id="featured">
     <div class="container">
 
@@ -320,9 +312,7 @@
     </div>
   </section>
 
-  <!-- ══════════════════════════════════════
-       FEATURES / HOW IT WORKS
-  ══════════════════════════════════════ -->
+  <!--FEATURES / HOW IT WORKS -->
   <section class="section-pad" id="about" style="background:#fff;">
     <div class="container">
       <div class="text-center mb-5 reveal">
@@ -363,9 +353,7 @@
     </div>
   </section>
 
-  <!-- ══════════════════════════════════════
-       CTA BANNER
-  ══════════════════════════════════════ -->
+  <!--CTA BANNER-->
   <section class="ce-cta">
     <div class="container text-center">
       <div class="reveal">
@@ -378,9 +366,7 @@
     </div>
   </section>
 
-  <!-- ══════════════════════════════════════
-       FOOTER
-  ══════════════════════════════════════ -->
+  <!--FOOTER-->
   <footer class="ce-footer">
     <div class="container">
       <div class="row g-4">
@@ -418,9 +404,7 @@
   <!-- Scroll to top button -->
   <button id="scrollTopBtn" title="Back to top"><i class="bi bi-arrow-up"></i></button>
 
-  <!-- ══════════════════════════════════════
-       MODALS
-  ══════════════════════════════════════ -->
+  <!--MODALS-->
 
   <!-- Pancakes Modal -->
   <div class="modal fade ce-modal" id="modalPancakes" tabindex="-1">

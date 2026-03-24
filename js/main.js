@@ -1,10 +1,3 @@
-/*
-   CookEase — main.js  (runs on all pages)
-   JS Features: Smooth Scrolling, Navbar scroll,
-   Scroll Reveal (IntersectionObserver),
-   Animated Counters, Scroll-to-top button,
-   Event Handling (hover effects, active nav)
-*/
 
 document.addEventListener('DOMContentLoaded', () => {
 

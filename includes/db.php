@@ -1,8 +1,4 @@
 <?php
-// ============================================
-//  CookEase — Database Connection
-//  File: includes/db.php
-// ============================================
 
 define('DB_HOST', 'localhost');
 define('DB_USER', 'root');       // XAMPP default username

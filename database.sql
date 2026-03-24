@@ -1,9 +1,3 @@
--- ============================================
---  CookEase — MySQL Database Export
---  Database: cookease_db
---  Generated for: ICT 2204 Web Technologies
---  Student: W. P. S. P. Weerasinghe | ICT/2023/018
--- ============================================
 
 CREATE DATABASE IF NOT EXISTS `cookease_db`
   CHARACTER SET utf8mb4
@@ -11,7 +5,7 @@ CREATE DATABASE IF NOT EXISTS `cookease_db`
 
 USE `cookease_db`;
 
--- ── Table: users ──────────────────────────────
+--  Table: users 
 CREATE TABLE IF NOT EXISTS `users` (
   `id`         INT(11)      NOT NULL AUTO_INCREMENT,
   `username`   VARCHAR(50)  NOT NULL UNIQUE,
@@ -21,7 +15,7 @@ CREATE TABLE IF NOT EXISTS `users` (
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
--- ── Table: recipes ────────────────────────────
+-- Table: recipes
 CREATE TABLE IF NOT EXISTS `recipes` (
   `id`           INT(11)      NOT NULL AUTO_INCREMENT,
   `title`        VARCHAR(150) NOT NULL,
@@ -39,7 +33,7 @@ CREATE TABLE IF NOT EXISTS `recipes` (
   FOREIGN KEY (`user_id`) REFERENCES `users`(`id`) ON DELETE SET NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
--- ── Table: messages (contact form) ────────────
+-- Table: messages (contact form)
 CREATE TABLE IF NOT EXISTS `messages` (
   `id`         INT(11)      NOT NULL AUTO_INCREMENT,
   `name`       VARCHAR(100) NOT NULL,

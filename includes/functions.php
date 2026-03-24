@@ -1,8 +1,4 @@
 <?php
-// ============================================
-//  CookEase — Helper Functions
-//  File: includes/functions.php
-// ============================================
 
 // Clean and sanitize user input
 function clean_input($data) {

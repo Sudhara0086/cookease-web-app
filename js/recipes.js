@@ -1,11 +1,3 @@
-/*
-   CookEase — recipes.js
-   JS Features:
-   - Dynamic Content Updates (live search)
-   - Category Filtering (no page reload)
-   - Results count update
-   - Event Handling (filter buttons, search)
-*/
 
 document.addEventListener('DOMContentLoaded', () => {
 

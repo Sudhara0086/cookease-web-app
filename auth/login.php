@@ -1,8 +1,5 @@
 <?php
-// ============================================
-//  CookEase — User Login
-//  File: auth/login.php
-// ============================================
+
 session_start();
 require_once '../includes/db.php';
 require_once '../includes/functions.php';

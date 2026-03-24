@@ -1,8 +1,6 @@
 <?php
-// ============================================
 //  CookEase — Add Recipe (PHP + DB)
 //  File: add-recipe.php
-// ============================================
 session_start();
 require_once 'includes/db.php';
 require_once 'includes/functions.php';
@@ -70,7 +68,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 </head>
 <body>
 
-  <!-- ══ NAVBAR ══ -->
+  <!--NAVBAR -->
   <nav class="navbar navbar-expand-lg ce-navbar fixed-top">
     <div class="container">
       <a class="navbar-brand" href="index.php">👨‍🍳 Cook<span>Ease</span></a>
@@ -95,7 +93,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     </div>
   </nav>
 
-  <!-- ══ PAGE HEADER ══ -->
+  <!--PAGE HEADER-->
   <div class="page-header">
     <div class="container">
       <nav aria-label="breadcrumb" style="margin-bottom:12px;">
@@ -109,7 +107,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     </div>
   </div>
 
-  <!-- ══ FORM ══ -->
+  <!-- FORM -->
   <div class="form-page">
     <div class="container">
       <div class="row justify-content-center">
